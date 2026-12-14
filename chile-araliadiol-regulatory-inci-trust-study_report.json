@@ -861,5 +861,9 @@
       ],
       "conclusion": "L'évaluation empirique de l'Araliadiol sur le marché chilien souligne une divergence critique entre l'efficacité du produit et la confiance réglementaire. Bien que les bénéfices anti-inflammatoires et antioxydants de l'ingrédient soient bien accueillis (Top-2-Box >70 % pour les problèmes liés à la pollution), le manque de confiance dans les cadres réglementaires locaux (Moyenne 2,77) crée une barrière à l'adoption massive. Cependant, la volonté écrasante de payer un premium pour des produits conformes à l'UE et divulgués de manière transparente (Top-2-Box 92 %) offre une voie stratégique. Le succès dépend de l'exploitation des outils de vérification par des tiers et de la mise en avant des tests de laboratoire indépendants plutôt que des affirmations marketing traditionnelles. Le NPS négatif (-36,0) reflète la friction causée par la disponibilité limitée et le scepticisme, nécessitant une présence omnicanale robuste et un contenu éducatif axé sur la transparence INCI. En s'alignant sur les normes de l'UE et en utilisant des marqueurs de confiance digitaux, RIMAN peut transformer l'incertitude réglementaire en avantage concurrentiel dans le secteur premium des soins de la peau en Amérique Latine."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
